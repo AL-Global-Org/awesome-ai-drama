@@ -216,7 +216,7 @@ flowchart TB
 | [SmartSub](https://github.com/buxuku/SmartSub) | 视频转字幕、翻译、AI 配音与声音克隆、字幕烧录的一站式桌面工具。 | 6.3k | 2026-12 |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | 字节 SeedVR / SeedVR2，基于扩散模型的视频修复和超分。 | 1.5k | 2026-01 |
 | [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | 实用的视频补帧，提升流畅度。 | 1.1k | 2026-08 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) 🆕 | 本地运行的开源剪辑软件（预览版），Claude Code、Codex 等 Agent 可通过 MCP 或 CLI 在多轨时间线上粗剪、加字幕，人再在同一个桌面应用里精修。 | 69 | 2026-12 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 本地运行的开源剪辑软件（预览版），Claude Code、Codex 等 Agent 可通过 MCP 或 CLI 在多轨时间线上粗剪、加字幕，人再在同一个桌面应用里精修。 | 69 | 2026-12 |
 
 ## 解说、推文与短视频二创
 
@@ -227,8 +227,8 @@ flowchart TB
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题或关键词，一键生成高清短视频。 | 149.2k | 2026-12 |
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 用大模型一键生成解说并剪辑视频，适合影视和短剧解说。 | 12.1k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 视频翻译配音桌面工具（原 YouDub-webui）：语音识别、字幕翻译、逐句声音克隆、人声分离和混音渲染。 | 6.0k | 2026-12 |
-| [dramaxis](https://github.com/Agions/dramaxis) | 剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。 | 473 | 2026-12 |
 | [AI_novel](https://github.com/tyxben/AI_novel) | 小说一键转短视频（有声书 + AI 配图），适用于抖音 / 小红书。 | 277 | 2026-12 |
+| [sielmi](https://github.com/Agions/sielmi) | 剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。 | - | - |
 
 ## ComfyUI 生态
 
@@ -284,7 +284,7 @@ flowchart TB
 |---|---|---:|---|
 | [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 🆕 | AI 短剧 · 漫剧 Skill 精选（只收技能包）。 | 3.5k | 2026-12 |
 | [awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | AI 视频制作与自媒体运营工具合集。 | 470 | 2026-12 |
-| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) 🆕 | AI 视频生产资源索引。 | 87 | 2026-12 |
+| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) | AI 视频生产资源索引。 | 87 | 2026-12 |
 
 ## 参与贡献
 

@@ -216,7 +216,7 @@ The last mile after generation: transcription, translation for overseas release,
 | [SmartSub](https://github.com/buxuku/SmartSub) | Desktop app to transcribe, translate, dub and burn subtitles. | 6.3k | 2026-12 |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | ByteDance SeedVR and SeedVR2, diffusion-based video restoration and upscaling. | 1.5k | 2026-01 |
 | [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | Practical frame interpolation for smoother motion. | 1.1k | 2026-08 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) 🆕 | Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app. | 69 | 2026-12 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app. | 69 | 2026-12 |
 
 ## Narration, novel promos and short video
 
@@ -227,8 +227,8 @@ For commentary videos, novel promos and highlight clips rather than full dramas.
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generates HD short videos from a topic or keyword. | 149.2k | 2026-12 |
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | One-click AI narration and editing, suited to film and drama recaps. | 12.1k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | Desktop app for video localization and dubbing (formerly YouDub-webui): transcription, subtitle translation, per-sentence voice cloning, vocal separation and mixing. | 6.0k | 2026-12 |
-| [dramaxis](https://github.com/Agions/dramaxis) | Multi-agent narrative and commentary platform that works with CapCut drafts. | 473 | 2026-12 |
 | [AI_novel](https://github.com/tyxben/AI_novel) | Turns novels into short videos with narration and AI images for Douyin and Xiaohongshu. | 277 | 2026-12 |
+| [sielmi](https://github.com/Agions/sielmi) | Multi-agent narrative and commentary platform that works with CapCut drafts. | - | - |
 
 ## ComfyUI ecosystem
 
@@ -284,7 +284,7 @@ The fastest way to get footage without a local setup. Features and pricing chang
 |---|---|---:|---|
 | [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 🆕 | Curated AI drama agent skills. | 3.5k | 2026-12 |
 | [awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | AI video production and social media tools. | 470 | 2026-12 |
-| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) 🆕 | Index of AI video production resources. | 87 | 2026-12 |
+| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) | Index of AI video production resources. | 87 | 2026-12 |
 
 ## Contributing
 

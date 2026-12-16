@@ -395,7 +395,7 @@ categories:
       - repo: liuzhao1225/YouDub-Desktop
         zh: "视频翻译配音桌面工具（原 YouDub-webui）：语音识别、字幕翻译、逐句声音克隆、人声分离和混音渲染。"
         en: "Desktop app for video localization and dubbing (formerly YouDub-webui): transcription, subtitle translation, per-sentence voice cloning, vocal separation and mixing."
-      - repo: Agions/dramaxis
+      - repo: Agions/sielmi
         zh: "剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。"
         en: "Multi-agent narrative and commentary platform that works with CapCut drafts."
       - repo: tyxben/AI_novel
