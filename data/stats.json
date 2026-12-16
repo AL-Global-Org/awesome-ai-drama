@@ -2,119 +2,119 @@
  "0xsline/StoryGen-Atelier": {
   "archived": false,
   "created": "2025-12-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-09-17",
-  "stars": 1050
+  "stars": 1055
  },
  "0xsline/short-drama": {
   "archived": false,
   "created": "2026-03-02",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-04-17",
-  "stars": 1754
+  "stars": 1763
  },
  "A-cat-with-carrots/OnlyShot": {
   "archived": false,
   "created": "2026-05-05",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-11-12",
-  "stars": 456
+  "stars": 458
  },
  "ACE-Music/ACE-Step-1.5": {
   "archived": false,
   "created": "2025-09-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 15978
+  "stars": 16072
  },
  "AaronFeng753/Waifu2x-Extension-GUI": {
   "archived": false,
   "created": "2020-01-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-13",
-  "stars": 17357
+  "stars": 17367
  },
- "Agions/dramaxis": {
+ "Agions/sielmi": {
   "archived": false,
   "created": "2025-02-28",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-04",
-  "stars": 473
+  "pushed": "2026-12-14",
+  "stars": 478
  },
  "Anil-matcha/Open-AI-Micro-Drama-Generator": {
   "archived": false,
   "created": "2023-06-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-11-30",
-  "stars": 616
+  "stars": 617
  },
  "Anning01/novelvids": {
   "archived": false,
   "created": "2026-02-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 419
+  "pushed": "2026-12-16",
+  "stars": 421
  },
  "ArcReel/ArcReel": {
   "archived": false,
   "created": "2026-02-07",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-14",
-  "stars": 7596
+  "pushed": "2026-12-16",
+  "stars": 7612
  },
  "ByteDance-Seed/SeedVR": {
   "archived": false,
   "created": "2025-06-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-01-27",
-  "stars": 1497
+  "stars": 1501
  },
  "Carasibana/ComfyUI-H3-FaceRefine": {
   "archived": false,
   "created": "2026-08-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-09-13",
-  "stars": 687
+  "stars": 690
  },
  "ChrisChen667788/wind-comic": {
   "archived": false,
   "created": "2026-04-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 841
+  "pushed": "2026-12-16",
+  "stars": 796
  },
  "Comfy-Org/ComfyUI": {
   "archived": false,
   "created": "2023-01-17",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
-  "pushed": "2026-12-14",
-  "stars": 151297
+  "pushed": "2026-12-16",
+  "stars": 151537
  },
  "Emily2040/seedance-2.0": {
   "archived": false,
   "created": "2026-02-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-10-03",
-  "stars": 8626
+  "stars": 8638
  },
  "Fannovel16/ComfyUI-Frame-Interpolation": {
   "archived": false,
   "created": "2023-07-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-11",
   "stars": 1105
@@ -122,7 +122,7 @@
  "Fantasy-AMAP/fantasy-talking": {
   "archived": false,
   "created": "2025-04-02",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
   "stars": 1631
@@ -130,135 +130,135 @@
  "FireRedTeam/FireRedTTS3": {
   "archived": false,
   "created": "2026-08-13",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-09-08",
-  "stars": 1734
+  "stars": 1694
  },
  "FlashML-org/FreeVideo": {
   "archived": false,
   "created": "2026-09-13",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
-  "stars": 6301
+  "stars": 6358
  },
  "Forget-C/Jellyfish": {
   "archived": false,
   "created": "2026-03-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-12-10",
-  "stars": 7676
+  "pushed": "2026-12-15",
+  "stars": 7687
  },
  "HBAI-Ltd/Toonflow-app": {
   "archived": false,
   "created": "2026-01-29",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-12",
-  "stars": 24474
+  "stars": 24608
  },
  "HeartMuLa/heartlib": {
   "archived": false,
   "created": "2026-01-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-08",
-  "stars": 3879
+  "stars": 3883
  },
  "Huanshere/VideoLingo": {
   "archived": false,
   "created": "2024-08-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-11-13",
-  "stars": 19628
+  "pushed": "2026-12-16",
+  "stars": 19649
  },
  "JGRFW/comfyui-AICG3D": {
   "archived": false,
   "created": "2026-09-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
   "pushed": "2026-12-12",
-  "stars": 829
+  "stars": 836
  },
  "JuneYaooo/awesome-ai-media-cn": {
   "archived": false,
   "created": "2026-04-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
-  "pushed": "2026-12-10",
-  "stars": 470
+  "pushed": "2026-12-16",
+  "stars": 471
  },
  "JuneYaooo/rea-video": {
   "archived": false,
   "created": "2026-10-29",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 19052
+  "pushed": "2026-12-16",
+  "stars": 19479
  },
  "KlingAIResearch/LivePortrait": {
   "archived": false,
   "created": "2024-07-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-06-01",
-  "stars": 19763
+  "stars": 19774
  },
  "KlingAIResearch/X-Dub": {
   "archived": false,
   "created": "2026-03-18",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-08-03",
-  "stars": 246
+  "stars": 247
  },
  "Kosinkadink/ComfyUI-VideoHelperSuite": {
   "archived": false,
   "created": "2023-09-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
   "pushed": "2026-11-24",
-  "stars": 1963
+  "stars": 1964
  },
  "LearnPrompt/awesome-seedance": {
   "archived": false,
   "created": "2026-08-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-13",
-  "stars": 2849
+  "pushed": "2026-12-15",
+  "stars": 2862
  },
  "Lightricks/ComfyUI-LTXVideo": {
   "archived": false,
   "created": "2024-11-21",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-11-12",
-  "stars": 4323
+  "stars": 4329
  },
  "Lightricks/LTX-2": {
   "archived": false,
   "created": "2026-01-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-24",
-  "stars": 10646
+  "stars": 10673
  },
  "Lightricks/LTX-Video": {
   "archived": false,
   "created": "2024-11-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-02",
-  "stars": 11693
+  "stars": 11715
  },
  "LingGuoAI/LingGuo-Drama": {
   "archived": false,
   "created": "2026-02-24",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-08-21",
   "stars": 1715
@@ -266,55 +266,55 @@
  "LingyiChen-AI/AIComicBuilder": {
   "archived": false,
   "created": "2026-03-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-04-27",
-  "stars": 2014
+  "stars": 2016
  },
  "MeiGen-AI/InfiniteTalk": {
   "archived": false,
   "created": "2025-08-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-05-22",
-  "stars": 8554
+  "stars": 8561
  },
  "MeiGen-AI/MultiTalk": {
   "archived": false,
   "created": "2025-05-28",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-05-22",
-  "stars": 3051
+  "stars": 3052
  },
  "MemeCalculate/moyin-creator": {
   "archived": false,
   "created": "2026-02-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "AGPL-3.0",
   "pushed": "2026-12-02",
-  "stars": 4926
+  "stars": 4927
  },
  "MiniMax-AI/MiniMax-H3": {
   "archived": false,
   "created": "2026-07-30",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-10-28",
-  "stars": 12754
+  "stars": 12746
  },
  "MiniMax-AI/MiniMax-H3-Image": {
   "archived": false,
   "created": "2026-11-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-11-11",
-  "stars": 565
+  "stars": 571
  },
  "OpenMOSS/MOSS-TTSD": {
   "archived": false,
   "created": "2025-06-17",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-01",
   "stars": 1435
@@ -322,23 +322,23 @@
  "PKU-YuanGroup/Helios": {
   "archived": false,
   "created": "2026-03-02",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-01",
-  "stars": 2306
+  "stars": 2309
  },
  "QwenAudio/CosyVoice": {
   "archived": false,
   "created": "2024-07-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
-  "stars": 24752
+  "stars": 24763
  },
  "QwenAudio/ThinkSound": {
   "archived": false,
   "created": "2025-06-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-12-11",
   "stars": 1387
@@ -346,55 +346,55 @@
  "QwenLM/Qwen-Image": {
   "archived": false,
   "created": "2025-08-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-02-10",
-  "stars": 8535
+  "stars": 8540
  },
  "QwenLM/Qwen3-TTS": {
   "archived": false,
   "created": "2026-01-21",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-03-17",
-  "stars": 15094
+  "stars": 15138
  },
  "SWivid/F5-TTS": {
   "archived": false,
   "created": "2024-10-08",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-08",
-  "stars": 15752
+  "stars": 15764
  },
  "SYSTRAN/faster-whisper": {
   "archived": false,
   "created": "2023-02-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-11-25",
-  "stars": 27500
+  "stars": 27551
  },
  "SandAI-org/MAGI-1": {
   "archived": false,
   "created": "2025-04-21",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-06-17",
-  "stars": 3843
+  "stars": 3841
  },
  "SkyworkAI/SkyReels-V2": {
   "archived": false,
   "created": "2025-04-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-01-29",
-  "stars": 7872
+  "stars": 7876
  },
  "SkyworkAI/SkyReels-V3": {
   "archived": false,
   "created": "2026-01-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-01-30",
   "stars": 615
@@ -402,79 +402,79 @@
  "Stonewuu/ai-fusion-video": {
   "archived": false,
   "created": "2026-03-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-01",
-  "stars": 1872
+  "stars": 1876
  },
  "Swayingleaves/novanova-studio": {
   "archived": false,
   "created": "2026-07-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 1224
+  "pushed": "2026-12-16",
+  "stars": 1287
  },
  "Tencent-Hunyuan/AuK": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-01",
-  "stars": 1656
+  "stars": 1658
  },
  "Tencent-Hunyuan/HunyuanVideo": {
   "archived": false,
   "created": "2024-11-28",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-10-08",
-  "stars": 12898
+  "stars": 12911
  },
  "Tencent-Hunyuan/HunyuanVideo-1.5": {
   "archived": false,
   "created": "2025-11-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-04-10",
-  "stars": 4636
+  "stars": 4635
  },
  "Tencent-Hunyuan/HunyuanVideo-Avatar": {
   "archived": false,
   "created": "2025-05-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2025-12-16",
-  "stars": 2236
+  "stars": 2239
  },
  "Tencent-Hunyuan/HunyuanVideo-I2V": {
   "archived": false,
   "created": "2025-03-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-04-07",
-  "stars": 1859
+  "stars": 1860
  },
  "Tencent-Hunyuan/MovieRoll": {
   "archived": false,
   "created": "2026-11-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-14",
-  "stars": 764
+  "stars": 804
  },
  "Tenney95/AI-Canvas-tauri": {
   "archived": false,
   "created": "2026-05-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
-  "pushed": "2026-12-14",
-  "stars": 487
+  "pushed": "2026-12-16",
+  "stars": 491
  },
  "TypeTale/TypeTale": {
   "archived": false,
   "created": "2025-04-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-08-21",
   "stars": 940
@@ -482,7 +482,7 @@
  "UllrAI/CineGen-ShortDrama": {
   "archived": false,
   "created": "2025-11-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-09-25",
   "stars": 599
@@ -490,23 +490,23 @@
  "UnderleveledBuilder/awesome-short-drama-skills": {
   "archived": false,
   "created": "2026-10-13",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "CC0-1.0",
-  "pushed": "2026-12-14",
-  "stars": 3450
+  "pushed": "2026-12-15",
+  "stars": 3509
  },
  "VanGong1999/screen-creative-skills": {
   "archived": false,
   "created": "2026-01-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 552
+  "pushed": "2026-12-16",
+  "stars": 555
  },
  "VectorSpaceLab/OmniGen2": {
   "archived": false,
   "created": "2025-06-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-03-20",
   "stars": 4121
@@ -514,7 +514,7 @@
  "Video-Rebirth/hyperflow-h3-flash": {
   "archived": false,
   "created": "2026-11-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-14",
   "stars": 272
@@ -522,255 +522,255 @@
  "WEIFENG2333/VideoCaptioner": {
   "archived": false,
   "created": "2024-10-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
   "pushed": "2026-09-12",
-  "stars": 16791
+  "stars": 16804
  },
  "Wan-Video/Wan-skills": {
   "archived": false,
   "created": "2026-03-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-04-17",
-  "stars": 83
+  "stars": 85
  },
  "Wan-Video/Wan2.1": {
   "archived": false,
   "created": "2025-02-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-03-05",
-  "stars": 17641
+  "stars": 17653
  },
  "Wan-Video/Wan2.2": {
   "archived": false,
   "created": "2025-07-28",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-09-21",
-  "stars": 19888
+  "stars": 20036
  },
  "ZeroLu/awesome-seedance": {
   "archived": false,
   "created": "2026-02-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 2922
+  "pushed": "2026-12-16",
+  "stars": 2923
  },
  "Zyphra/ZONOS3-Mini": {
   "archived": false,
   "created": "2026-10-29",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-07",
-  "stars": 447
+  "stars": 456
  },
  "ai-boost/awesome-image-video-prompts": {
   "archived": false,
   "created": "2023-11-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
-  "pushed": "2026-12-10",
-  "stars": 3707
+  "pushed": "2026-12-15",
+  "stars": 3708
  },
  "alibaba/lumenx": {
   "archived": false,
   "created": "2026-02-05",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-07",
-  "stars": 1552
+  "stars": 1558
  },
  "antgroup/echomimic_v3": {
   "archived": false,
   "created": "2025-07-24",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-03-18",
-  "stars": 1160
+  "stars": 1161
  },
  "anymouschina/TapCanvas": {
   "archived": false,
   "created": "2025-11-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-09",
-  "stars": 759
+  "stars": 760
  },
  "aqm857886159/Nomi": {
   "archived": false,
   "created": "2026-05-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-14",
-  "stars": 701
+  "pushed": "2026-12-16",
+  "stars": 706
  },
  "bilibili/GPT-SoVITS": {
   "archived": false,
   "created": "2024-01-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-11-11",
-  "stars": 64608
+  "stars": 64643
  },
  "boson-ai/higgs-audio": {
   "archived": false,
   "created": "2025-07-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
-  "stars": 8416
+  "stars": 8419
  },
  "buxuku/SmartSub": {
   "archived": false,
   "created": "2024-05-21",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-10",
-  "stars": 6337
+  "stars": 6350
  },
  "bytedance/MegaTTS3": {
   "archived": false,
   "created": "2025-03-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-06-15",
-  "stars": 6113
+  "stars": 6112
  },
  "chatfire-AI/huobao-drama": {
   "archived": false,
   "created": "2026-01-05",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
-  "pushed": "2026-12-06",
-  "stars": 18440
+  "pushed": "2026-12-15",
+  "stars": 18471
  },
  "chillzhuang/Kinema": {
   "archived": false,
   "created": "2026-08-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "AGPL-3.0",
   "pushed": "2026-11-16",
-  "stars": 256
+  "stars": 246
  },
  "ddcat-ai/open-ai-canvas": {
   "archived": false,
   "created": "2026-07-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-11",
-  "stars": 2288
+  "stars": 2298
  },
  "dexhunter/seedance2-skill": {
   "archived": false,
   "created": "2026-02-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-09-19",
-  "stars": 4710
+  "stars": 4675
  },
  "dramaclaw/dramaclaw": {
   "archived": false,
   "created": "2026-03-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
-  "pushed": "2026-12-14",
-  "stars": 6555
+  "pushed": "2026-12-15",
+  "stars": 6080
  },
  "eternityspring/shuohao-skills": {
   "archived": false,
   "created": "2026-08-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 7709
+  "pushed": "2026-12-16",
+  "stars": 7745
  },
  "fishaudio/fish-speech": {
   "archived": false,
   "created": "2023-10-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-07",
-  "stars": 34158
+  "stars": 34183
  },
  "frankShan001/CutVoke": {
   "archived": false,
   "created": "2026-09-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-13",
-  "stars": 69
+  "pushed": "2026-12-16",
+  "stars": 73
  },
  "fspecii/ace-step-ui": {
   "archived": false,
   "created": "2026-02-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-06-27",
-  "stars": 5346
+  "stars": 5350
  },
  "harry0703/MoneyPrinterTurbo": {
   "archived": false,
   "created": "2024-03-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 149159
+  "pushed": "2026-12-16",
+  "stars": 149332
  },
  "hkchengrex/MMAudio": {
   "archived": false,
   "created": "2024-12-07",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-02-23",
-  "stars": 2404
+  "stars": 2410
  },
  "hpcaitech/Open-Sora": {
   "archived": false,
   "created": "2024-02-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-04-09",
-  "stars": 29984
+  "stars": 29985
  },
  "hzwer/Practical-RIFE": {
   "archived": false,
   "created": "2021-06-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-08-27",
-  "stars": 1071
+  "stars": 1075
  },
  "inclusionAI/Ming-3.0-tts": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-11-19",
-  "stars": 719
+  "stars": 721
  },
  "index-tts/index-tts": {
   "archived": false,
   "created": "2025-02-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-09-29",
-  "stars": 25564
+  "stars": 25580
  },
  "jianchang512/pyvideotrans": {
   "archived": false,
   "created": "2023-10-02",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
-  "pushed": "2026-12-14",
-  "stars": 20085
+  "pushed": "2026-12-16",
+  "stars": 20107
  },
  "jixiaozhong/Sonic": {
   "archived": false,
   "created": "2024-11-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-09",
   "stars": 3284
@@ -778,199 +778,199 @@
  "k4yt3x/video2x": {
   "archived": false,
   "created": "2018-02-24",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "AGPL-3.0",
   "pushed": "2026-03-07",
-  "stars": 23100
+  "stars": 23130
  },
  "kandinskylab/kandinsky-6": {
   "archived": false,
   "created": "2026-10-05",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-11",
-  "stars": 356
+  "stars": 358
  },
  "kijai/ComfyUI-WanVideoWrapper": {
   "archived": false,
   "created": "2025-02-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-13",
-  "stars": 6856
+  "stars": 6858
  },
  "liangdabiao/Seedance2-Storyboard-Generator": {
   "archived": false,
   "created": "2026-02-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-12-12",
-  "stars": 3072
+  "stars": 3083
  },
  "linyqh/NarratoAI": {
   "archived": false,
   "created": "2024-08-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-10-24",
-  "stars": 12099
+  "stars": 12116
  },
  "liuzhao1225/YouDub-Desktop": {
   "archived": false,
   "created": "2023-12-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 5980
+  "pushed": "2026-12-15",
+  "stars": 5993
  },
  "lixiaoxiao9888-create/manju-laoli-skill": {
   "archived": false,
   "created": "2026-08-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 3859
+  "stars": 3897
  },
  "lixiaoxiao9888-create/short-drama-factory": {
   "archived": false,
   "created": "2026-08-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-02",
-  "stars": 814
+  "stars": 823
  },
  "lllyasviel/FramePack": {
   "archived": false,
   "created": "2025-04-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2025-10-16",
-  "stars": 17451
+  "stars": 17456
  },
  "looplj/reveric": {
   "archived": false,
   "created": "2026-10-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
-  "pushed": "2026-12-12",
-  "stars": 1177
+  "pushed": "2026-12-15",
+  "stars": 1190
  },
  "m-bain/whisperX": {
   "archived": false,
   "created": "2022-12-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "BSD-2-Clause",
   "pushed": "2026-11-21",
-  "stars": 26802
+  "stars": 26851
  },
  "mangfufu/director-desk": {
   "archived": false,
   "created": "2026-09-06",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-02",
-  "stars": 583
+  "stars": 584
  },
  "microsoft/VibeVoice": {
   "archived": false,
   "created": "2025-08-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-10-08",
-  "stars": 57832
+  "stars": 57846
  },
  "mltframework/shotcut": {
   "archived": false,
   "created": "2012-04-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "GPL-3.0",
-  "pushed": "2026-12-14",
-  "stars": 15945
+  "pushed": "2026-12-15",
+  "stars": 15959
  },
  "multimodal-art-projection/YuE": {
   "archived": false,
   "created": "2025-01-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
   "pushed": "2026-11-01",
-  "stars": 14031
+  "stars": 14048
  },
  "neopen/story-shot-agent": {
   "archived": false,
   "created": "2025-10-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
+  "pushed": "2026-12-15",
   "stars": 259
  },
  "shijue-aid/aid-studio": {
   "archived": false,
   "created": "2026-07-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 2059
+  "stars": 2071
  },
  "shuyu-labs/BigBanana-AI-Director": {
   "archived": false,
   "created": "2026-01-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-13",
-  "stars": 2516
+  "stars": 2521
  },
  "songguoxs/seedance-prompt-skill": {
   "archived": false,
   "created": "2026-02-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-02-12",
-  "stars": 3070
+  "stars": 3076
  },
  "tyxben/AI_novel": {
   "archived": false,
   "created": "2026-02-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-14",
+  "pushed": "2026-12-15",
   "stars": 277
  },
  "ukr8b3g-cmyk/H3-Character-Sheet-Designer": {
   "archived": false,
   "created": "2026-10-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "NOASSERTION",
   "pushed": "2026-12-06",
-  "stars": 711
+  "stars": 710
  },
  "xhongc/ai_story": {
   "archived": false,
   "created": "2025-11-08",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
-  "pushed": "2026-12-14",
-  "stars": 2217
+  "pushed": "2026-12-16",
+  "stars": 2218
  },
  "xinntao/Real-ESRGAN": {
   "archived": false,
   "created": "2021-07-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "BSD-3-Clause",
   "pushed": "2024-08-06",
-  "stars": 38145
+  "stars": 38192
  },
  "xuanyustudio/LocalMiniDrama": {
   "archived": false,
   "created": "2026-02-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-13",
-  "stars": 2674
+  "pushed": "2026-12-15",
+  "stars": 2689
  },
  "yi1108/printfilm": {
   "archived": false,
   "created": "2026-09-10",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-12-11",
   "stars": 7084
@@ -978,41 +978,41 @@
  "zenstory-ai/drama-skills": {
   "archived": false,
   "created": "2026-07-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-09",
-  "stars": 5773
+  "pushed": "2026-12-15",
+  "stars": 5858
  },
  "zenstory-ai/oh-story-dsh": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
-  "pushed": "2026-12-13",
-  "stars": 899
+  "pushed": "2026-12-15",
+  "stars": 905
  },
  "zhaihao118/Micro-Drama-Skills": {
   "archived": false,
   "created": "2026-02-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-02-23",
-  "stars": 352
+  "stars": 353
  },
  "zhanghao123vip/ai-manju-skills": {
   "archived": false,
   "created": "2026-10-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": "MIT",
   "pushed": "2026-11-01",
-  "stars": 1155
+  "stars": 1159
  },
  "zhaotoday/awesome-ai-video": {
   "archived": false,
   "created": "2026-09-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "license": null,
   "pushed": "2026-12-12",
-  "stars": 87
+  "stars": 88
  }
 }
