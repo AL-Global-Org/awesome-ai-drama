@@ -180,7 +180,6 @@ Make characters deliver their lines. InfiniteTalk and MultiTalk handle long and 
 | [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) | Unlimited-length talking video for image-to-video and video-to-video. | 8.6k | 2026-05 |
 | [Sonic](https://github.com/jixiaozhong/Sonic) | Portrait animation driven by global audio perception. | 3.3k | 2026-12 |
 | [MultiTalk](https://github.com/MeiGen-AI/MultiTalk) | Audio-driven multi-person conversational video generation. | 3.1k | 2026-05 |
-| [HunyuanVideo-Avatar](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar) 💤 | Hunyuan video avatar for audio-driven multi-character animation. | 2.2k | 2025-12 |
 | [fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) | Talking portrait generation with coherent motion. | 1.6k | 2026-12 |
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | Ant Group EchoMimic V3, 1.3B multimodal human animation. | 1.2k | 2026-03 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | X-Dub from the Kling team, mask-free visual dubbing that re-syncs a person's mouth in existing footage to new audio; single-person shots only for now. | 247 | 2026-08 |
@@ -228,7 +227,7 @@ For commentary videos, novel promos and highlight clips rather than full dramas.
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | One-click AI narration and editing, suited to film and drama recaps. | 12.2k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | Desktop app for video localization and dubbing (formerly YouDub-webui): transcription, subtitle translation, per-sentence voice cloning, vocal separation and mixing. | 6.0k | 2026-12 |
 | [sielmi](https://github.com/Agions/sielmi) | Multi-agent narrative and commentary platform that works with CapCut drafts. | 478 | 2026-12 |
-| [AI_novel](https://github.com/tyxben/AI_novel) | Turns novels into short videos with narration and AI images for Douyin and Xiaohongshu. | 279 | 2026-12 |
+| [AI_novel](https://github.com/tyxben/AI_novel) | AI creative workshop that writes long novels with a multi-agent pipeline and turns chapters into 9:16 motion-comic videos with character references and multi-voice narration, plus audio dramas and idea-to-video shorts; web UI, CLI and MCP. | 279 | 2026-12 |
 
 ## ComfyUI ecosystem
 

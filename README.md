@@ -180,7 +180,6 @@ flowchart TB
 | [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) | 不限时长的说话视频生成，支持图生视频和视频生视频。 | 8.6k | 2026-05 |
 | [Sonic](https://github.com/jixiaozhong/Sonic) | 关注全局音频感知的人像动画。 | 3.3k | 2026-12 |
 | [MultiTalk](https://github.com/MeiGen-AI/MultiTalk) | 音频驱动的多人对话视频生成。 | 3.1k | 2026-05 |
-| [HunyuanVideo-Avatar](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar) 💤 | 混元视频数字人，音频驱动的多角色动画。 | 2.2k | 2025-12 |
 | [fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) | 动作连贯的说话人像生成。 | 1.6k | 2026-12 |
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | 蚂蚁 EchoMimic V3，1.3B 参数的多模态人体动画。 | 1.2k | 2026-03 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | 可灵团队的 X-Dub，无需遮罩的视频对口型：给已有视频里的人物换一段音频并重新生成嘴型，目前只支持单人画面。 | 247 | 2026-08 |
@@ -228,7 +227,7 @@ flowchart TB
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 用大模型一键生成解说并剪辑视频，适合影视和短剧解说。 | 12.2k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 视频翻译配音桌面工具（原 YouDub-webui）：语音识别、字幕翻译、逐句声音克隆、人声分离和混音渲染。 | 6.0k | 2026-12 |
 | [sielmi](https://github.com/Agions/sielmi) | 剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。 | 478 | 2026-12 |
-| [AI_novel](https://github.com/tyxben/AI_novel) | 小说一键转短视频（有声书 + AI 配图），适用于抖音 / 小红书。 | 279 | 2026-12 |
+| [AI_novel](https://github.com/tyxben/AI_novel) | AI 创意工坊：多 Agent 长篇小说写作，并能把章节转成带角色定妆和多角色配音的 9:16 推文漫剧、多角色广播剧，也能一句灵感直接出短视频，提供 Web UI、CLI 和 MCP。 | 279 | 2026-12 |
 
 ## ComfyUI 生态
 

@@ -296,9 +296,6 @@ categories:
       - repo: MeiGen-AI/MultiTalk
         zh: "音频驱动的多人对话视频生成。"
         en: "Audio-driven multi-person conversational video generation."
-      - repo: Tencent-Hunyuan/HunyuanVideo-Avatar
-        zh: "混元视频数字人，音频驱动的多角色动画。"
-        en: "Hunyuan video avatar for audio-driven multi-character animation."
       - repo: Fantasy-AMAP/fantasy-talking
         zh: "动作连贯的说话人像生成。"
         en: "Talking portrait generation with coherent motion."
@@ -399,8 +396,8 @@ categories:
         zh: "剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。"
         en: "Multi-agent narrative and commentary platform that works with CapCut drafts."
       - repo: tyxben/AI_novel
-        zh: "小说一键转短视频（有声书 + AI 配图），适用于抖音 / 小红书。"
-        en: "Turns novels into short videos with narration and AI images for Douyin and Xiaohongshu."
+        zh: "AI 创意工坊：多 Agent 长篇小说写作，并能把章节转成带角色定妆和多角色配音的 9:16 推文漫剧、多角色广播剧，也能一句灵感直接出短视频，提供 Web UI、CLI 和 MCP。"
+        en: "AI creative workshop that writes long novels with a multi-agent pipeline and turns chapters into 9:16 motion-comic videos with character references and multi-voice narration, plus audio dramas and idea-to-video shorts; web UI, CLI and MCP."
 
   - id: comfyui
     zh: "ComfyUI 生态"
