@@ -90,6 +90,8 @@ flowchart TB
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | 免费轻量的 AI 无限画布，支持短剧剧本、角色、分镜、出图出视频和剪辑，集成 ComfyUI、Agent、MCP。 | 496 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | AI 漫剧与短剧创作工作台，覆盖故事创作、角色资产、分镜和出图出视频，支持本地部署。 | 435 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | 由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。 | 241 | 2026-11 |
+| [ai-moive-studio](https://github.com/869413421/ai-moive-studio) | AICON，开源 AI 视频创作工作台：在无限画布上用自然语言助手搭建文本、图片、视频节点工作流，把小说和剧本拆成角色、分镜和关键帧再生成视频，也能按章节配图配音做解说视频，支持 Docker 自部署和自定义模型服务。 | - | - |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | 浏览器里的开源 3D 预演工具：搭场景、给角色排动作、设计机位和剪辑点（也可以让 Agent 按描述搭建），导出给 AI 视频模型用的参考视频和逐镜提示词，或整条时间线的深度视频；一条 npx 命令即可启动。 | - | - |
 
 ## Agent Skills（剧本 · 分镜 · 提示词）
 
@@ -137,6 +139,8 @@ flowchart TB
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 多模态视频生成模型。 | 619 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video，3B 和 29B 两个尺寸的开源音视频联合生成模型，文生或图生 5 秒带同步音频（含口型）的视频，支持 Diffusers 和 ComfyUI。 | 365 | 2026-12 |
 | [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) 🆕 | HyperFlow H3 Flash，把 MiniMax H3 压缩到约 14B 参数，4 至 8 步生成带立体声的视频，支持文生、首尾帧和多参考生成；提供 INT8 和 GGUF 权重（Q4 约 9 GB，24 GB 显卡可跑）和 ComfyUI 节点，权重沿用 MiniMax H3 社区许可。 | 276 | 2026-11 |
+| [Sana](https://github.com/NVlabs/Sana) | NVIDIA SANA 系列代码库，含 SANA-Video 2.0（5B，720p 文生视频和文图生视频，有 4 步预览版）和 SANA-Video 2.5（16B，由文本生成 5 至 15 秒、带同步立体声的 768p 视频）；2.5 生成 5 秒约需 46 GB 显存，少步数模型沿用 MiniMax H3 社区许可。 | - | - |
+| [h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | MiniMax H3 的 ncnn 实现，单个可执行文件通过 Vulkan 在 NVIDIA、AMD、Intel 和苹果显卡上推理，不依赖 CUDA、PyTorch 和 Python，支持文生、首尾帧和多参考生成带立体声的视频，以及 LoRA 和权重流式加载。 | - | - |
 
 ## 角色一致性与图像生成 / 编辑
 
@@ -169,6 +173,7 @@ flowchart TB
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | 多说话人长对话合成，零样本克隆，适合角色对白。 | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts 语音合成模型，支持中英日韩等语言和四川话、粤语，可声音克隆、用文字描述设计音色、按情绪标签合成，tiny 版还能生成多人对话。 | 738 | 2026-11 |
 | [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) 🆕 | Zyphra 的 ZONOS3-Mini 多语种 TTS，覆盖含中文在内的 43 种语言，零样本声音克隆，可调情绪、口音、语速和逐词重音，提供 PyTorch、MLX、ggml 和浏览器 WebGPU 等本地运行方式。 | 470 | 2026-12 |
+| [yovoice](https://github.com/leemysw/yovoice) | 本地离线的音频创作桌面应用（macOS / Windows / Linux，基于 audio.cpp）：零样本声音克隆、按描述设计音色、调情绪语气，可导入文本或字幕给每句台词分配角色逐句配音，另有转写字幕和 ACE-Step / YuE2 歌曲生成，带 MCP；部分模型权重仅限非商用。 | - | - |
 
 ## 口型同步与对话视频
 
@@ -183,6 +188,7 @@ flowchart TB
 | [fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) | 动作连贯的说话人像生成。 | 1.6k | 2026-12 |
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | 蚂蚁 EchoMimic V3，1.3B 参数的多模态人体动画。 | 1.2k | 2026-03 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | 可灵团队的 X-Dub，无需遮罩的视频对口型：给已有视频里的人物换一段音频并重新生成嘴型，目前只支持单人画面。 | 247 | 2026-08 |
+| [ComplexSync](https://github.com/Playmate111/ComplexSync) | 趣丸科技的 ComplexSync（WACV 2027）视频对口型模型：保留原视频人物外观，按新音频重新生成嘴部，面向复杂画面；开源推理代码和 12 步、1 步两个权重，1 步版额外做了遮挡修复、速度快约一个数量级。 | - | - |
 
 ## 配乐与音效
 
@@ -196,6 +202,7 @@ flowchart TB
 | [heartlib](https://github.com/HeartMuLa/heartlib) | HeartMuLa 开源音乐生成模型。 | 3.9k | 2026-12 |
 | [MMAudio](https://github.com/hkchengrex/MMAudio) | 根据视频生成匹配的音频。 | 2.4k | 2026-02 |
 | [ThinkSound](https://github.com/QwenAudio/ThinkSound) | 通义 ThinkSound，用思维链从任意模态生成音频，可给画面配音效。 | 1.4k | 2026-12 |
+| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash 本地歌曲生成：根据描述和可选歌词生成最长 10 分钟、30 种语言的 48 kHz 立体声歌曲或纯音乐，边生成边播放，最低 8 GB 显存，可先写可编辑的乐谱，也能翻唱、分轨和转 MIDI；代码 Apache-2.0，权重为社区许可。 | - | - |
 
 ## 剪辑、字幕与后期
 
@@ -243,6 +250,7 @@ flowchart TB
 | [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | ComfyUI 补帧节点。 | 1.1k | 2026-12 |
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) | ComfyUI 本地短剧工作台插件，支持长视频生成。 | 854 | 2026-12 |
 | [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI 节点包，逐帧跟踪 MiniMax H3 视频里的小脸，裁切放大后用 H3 重绘再贴回原片，改善远景、全景镜头里的人脸质量。 | 692 | 2026-12 |
+| [ComfyUI-H3-Continuity-Studio](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) | ComfyUI 节点包，把 MiniMax H3 变成多镜头时间线：把前面片段的画面记忆带进后续镜头（换场景、换机位后也能延续），带俯视场景图、非破坏性剪辑、按区间局部重生成和故事写作辅助，另有抑制长链生成色偏的保护节点。 | - | - |
 
 ## 提示词与案例库
 

@@ -90,6 +90,8 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 496 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 435 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 241 | 2026-11 |
+| [ai-moive-studio](https://github.com/869413421/ai-moive-studio) | AICON, an infinite-canvas AI video workspace where a natural-language assistant wires text, image and video nodes; it breaks novels and scripts into characters, storyboards and keyframes for video generation and can build narrated chapter videos; self-hosted with Docker and your own model providers. | - | - |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) | Open-source 3D previs studio in the browser: block a set, move characters and set camera moves and cuts (or let an agent build the scene from a description), then export a reference video with per-shot prompts or a depth pass of the timeline for AI video models; starts with one npx command. | - | - |
 
 ## Agent skills (script, storyboard, prompts)
 
@@ -137,6 +139,8 @@ Video models with downloadable weights for local runs or ComfyUI. Without enough
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 multimodal video generation model. | 619 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video, open 3B and 29B models that generate 5-second clips with synchronized audio (including lip sync) from text or an image; works with Diffusers and ComfyUI. | 365 | 2026-12 |
 | [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) 🆕 | HyperFlow H3 Flash, a MiniMax H3 compressed to about 14B parameters that renders video with stereo audio in 4 to 8 steps from text, first/last frames or references; ships INT8 and GGUF weights (Q4 about 9 GB, runs on 24 GB GPUs) and ComfyUI nodes, under the MiniMax H3 Community License. | 276 | 2026-11 |
+| [Sana](https://github.com/NVlabs/Sana) | NVIDIA's SANA codebase, including SANA-Video 2.0 (5B, 720p text-to-video and text+image-to-video, with a 4-step preview) and SANA-Video 2.5 (16B, 5 to 15 s of 768p video with synchronized stereo audio from text); a 5 s clip with 2.5 needs about 46 GB of VRAM, and the few-step model follows the MiniMax H3 Community License. | - | - |
+| [h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | ncnn port of MiniMax H3 as a standalone executable that runs on NVIDIA, AMD, Intel and Apple GPUs through Vulkan without CUDA, PyTorch or Python; supports text, first/last-frame and multi-reference generation with stereo audio, LoRAs and weight streaming. | - | - |
 
 ## Character consistency and image generation
 
@@ -169,6 +173,7 @@ Character voices and narration. For multi-speaker dialogue, look at dialogue mod
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Long-form multi-speaker dialogue synthesis with zero-shot cloning, good for character dialogue. | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model. | 738 | 2026-11 |
 | [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) 🆕 | Zyphra's ZONOS3-Mini multilingual TTS covering 43 languages including Mandarin, with zero-shot voice cloning and control over emotion, accent, pace and word emphasis; runs locally via PyTorch, MLX, ggml or in-browser WebGPU. | 470 | 2026-12 |
+| [yovoice](https://github.com/leemysw/yovoice) | Offline audio studio for macOS, Windows and Linux built on audio.cpp: zero-shot voice cloning, voice design from a description and emotion control, story dubbing that assigns a character to each line of an imported script or subtitle file, plus transcription and ACE-Step / YuE2 song generation, with an MCP server; some model weights are non-commercial only. | - | - |
 
 ## Lip sync and talking video
 
@@ -183,6 +188,7 @@ Make characters deliver their lines. InfiniteTalk and MultiTalk handle long and 
 | [fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) | Talking portrait generation with coherent motion. | 1.6k | 2026-12 |
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | Ant Group EchoMimic V3, 1.3B multimodal human animation. | 1.2k | 2026-03 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | X-Dub from the Kling team, mask-free visual dubbing that re-syncs a person's mouth in existing footage to new audio; single-person shots only for now. | 247 | 2026-08 |
+| [ComplexSync](https://github.com/Playmate111/ComplexSync) | ComplexSync from Quwan (WACV 2027), a video lip-sync model that keeps the person's look in existing footage and regenerates the mouth for new audio in complex scenes; inference code with 12-step and 1-step checkpoints, the latter adding occlusion restoration and running about ten times faster. | - | - |
 
 ## Music and sound effects
 
@@ -196,6 +202,7 @@ Score, theme songs and Foley. MMAudio and ThinkSound generate sound effects from
 | [heartlib](https://github.com/HeartMuLa/heartlib) | HeartMuLa open music generation model. | 3.9k | 2026-12 |
 | [MMAudio](https://github.com/hkchengrex/MMAudio) | Video-to-audio synthesis. | 2.4k | 2026-02 |
 | [ThinkSound](https://github.com/QwenAudio/ThinkSound) | ThinkSound, chain-of-thought audio generation from any modality, including video. | 1.4k | 2026-12 |
+| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash local song generation: up to 10 minutes of 48 kHz stereo songs in 30 languages or instrumentals from a description and optional lyrics, streamed while it renders on GPUs from 8 GB, with an editable score step, covers, stem splitting and MIDI transcription; Apache-2.0 code, community-licensed weights. | - | - |
 
 ## Editing, subtitles and post-production
 
@@ -243,6 +250,7 @@ The core of most local setups; nearly every open video, voice and lip-sync model
 | [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | Frame interpolation nodes for ComfyUI. | 1.1k | 2026-12 |
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) | Local short-drama workspace plugin for ComfyUI with long-video generation. | 854 | 2026-12 |
 | [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI nodes that track small faces in MiniMax H3 video frame by frame, crop and regenerate them with H3, then composite them back to fix faces in wide and distant shots. | 692 | 2026-12 |
+| [ComfyUI-H3-Continuity-Studio](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) | ComfyUI node pack that turns MiniMax H3 into a multi-shot timeline, carrying visual memory from earlier clips into later shots across scene and camera changes, with top-down scene maps, non-destructive editing, range-based regeneration, story-writing helpers and a node that limits colour drift over long chains. | - | - |
 
 ## Prompt and case libraries
 

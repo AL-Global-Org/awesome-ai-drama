@@ -96,6 +96,12 @@ categories:
       - repo: mangfufu/director-desk
         zh: "AI 短剧三维预演工具：用白模搭场景、安排角色走位、设计多机位路径和希区柯克变焦、手持抖动等运镜，批量导出参考视频和每场的视频提示词，内置 AI 助手，也能让 MCP Agent 直接改工程。"
         en: "3D previs tool for AI short dramas: block out sets and actor movement with grey-box assets, design multi-camera paths, dolly zooms and handheld shake, and batch-export reference videos with per-scene video prompts; a built-in assistant or an MCP agent can edit the project."
+      - repo: 869413421/ai-moive-studio
+        zh: "AICON，开源 AI 视频创作工作台：在无限画布上用自然语言助手搭建文本、图片、视频节点工作流，把小说和剧本拆成角色、分镜和关键帧再生成视频，也能按章节配图配音做解说视频，支持 Docker 自部署和自定义模型服务。"
+        en: "AICON, an infinite-canvas AI video workspace where a natural-language assistant wires text, image and video nodes; it breaks novels and scripts into characters, storyboards and keyframes for video generation and can build narrated chapter videos; self-hosted with Docker and your own model providers."
+      - repo: HaD0Yun/CozyClay
+        zh: "浏览器里的开源 3D 预演工具：搭场景、给角色排动作、设计机位和剪辑点（也可以让 Agent 按描述搭建），导出给 AI 视频模型用的参考视频和逐镜提示词，或整条时间线的深度视频；一条 npx 命令即可启动。"
+        en: "Open-source 3D previs studio in the browser: block a set, move characters and set camera moves and cuts (or let an agent build the scene from a description), then export a reference video with per-shot prompts or a depth pass of the timeline for AI video models; starts with one npx command."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"
@@ -209,6 +215,12 @@ categories:
       - repo: Video-Rebirth/hyperflow-h3-flash
         zh: "HyperFlow H3 Flash，把 MiniMax H3 压缩到约 14B 参数，4 至 8 步生成带立体声的视频，支持文生、首尾帧和多参考生成；提供 INT8 和 GGUF 权重（Q4 约 9 GB，24 GB 显卡可跑）和 ComfyUI 节点，权重沿用 MiniMax H3 社区许可。"
         en: "HyperFlow H3 Flash, a MiniMax H3 compressed to about 14B parameters that renders video with stereo audio in 4 to 8 steps from text, first/last frames or references; ships INT8 and GGUF weights (Q4 about 9 GB, runs on 24 GB GPUs) and ComfyUI nodes, under the MiniMax H3 Community License."
+      - repo: NVlabs/Sana
+        zh: "NVIDIA SANA 系列代码库，含 SANA-Video 2.0（5B，720p 文生视频和文图生视频，有 4 步预览版）和 SANA-Video 2.5（16B，由文本生成 5 至 15 秒、带同步立体声的 768p 视频）；2.5 生成 5 秒约需 46 GB 显存，少步数模型沿用 MiniMax H3 社区许可。"
+        en: "NVIDIA's SANA codebase, including SANA-Video 2.0 (5B, 720p text-to-video and text+image-to-video, with a 4-step preview) and SANA-Video 2.5 (16B, 5 to 15 s of 768p video with synchronized stereo audio from text); a 5 s clip with 2.5 needs about 46 GB of VRAM, and the few-step model follows the MiniMax H3 Community License."
+      - repo: nihui/h3-ncnn-vulkan
+        zh: "MiniMax H3 的 ncnn 实现，单个可执行文件通过 Vulkan 在 NVIDIA、AMD、Intel 和苹果显卡上推理，不依赖 CUDA、PyTorch 和 Python，支持文生、首尾帧和多参考生成带立体声的视频，以及 LoRA 和权重流式加载。"
+        en: "ncnn port of MiniMax H3 as a standalone executable that runs on NVIDIA, AMD, Intel and Apple GPUs through Vulkan without CUDA, PyTorch or Python; supports text, first/last-frame and multi-reference generation with stereo audio, LoRAs and weight streaming."
 
   - id: consistency
     zh: "角色一致性与图像生成 / 编辑"
@@ -277,6 +289,9 @@ categories:
       - repo: Zyphra/ZONOS3-Mini
         zh: "Zyphra 的 ZONOS3-Mini 多语种 TTS，覆盖含中文在内的 43 种语言，零样本声音克隆，可调情绪、口音、语速和逐词重音，提供 PyTorch、MLX、ggml 和浏览器 WebGPU 等本地运行方式。"
         en: "Zyphra's ZONOS3-Mini multilingual TTS covering 43 languages including Mandarin, with zero-shot voice cloning and control over emotion, accent, pace and word emphasis; runs locally via PyTorch, MLX, ggml or in-browser WebGPU."
+      - repo: leemysw/yovoice
+        zh: "本地离线的音频创作桌面应用（macOS / Windows / Linux，基于 audio.cpp）：零样本声音克隆、按描述设计音色、调情绪语气，可导入文本或字幕给每句台词分配角色逐句配音，另有转写字幕和 ACE-Step / YuE2 歌曲生成，带 MCP；部分模型权重仅限非商用。"
+        en: "Offline audio studio for macOS, Windows and Linux built on audio.cpp: zero-shot voice cloning, voice design from a description and emotion control, story dubbing that assigns a character to each line of an imported script or subtitle file, plus transcription and ACE-Step / YuE2 song generation, with an MCP server; some model weights are non-commercial only."
 
   - id: lipsync
     zh: "口型同步与对话视频"
@@ -305,6 +320,9 @@ categories:
       - repo: KlingAIResearch/X-Dub
         zh: "可灵团队的 X-Dub，无需遮罩的视频对口型：给已有视频里的人物换一段音频并重新生成嘴型，目前只支持单人画面。"
         en: "X-Dub from the Kling team, mask-free visual dubbing that re-syncs a person's mouth in existing footage to new audio; single-person shots only for now."
+      - repo: Playmate111/ComplexSync
+        zh: "趣丸科技的 ComplexSync（WACV 2027）视频对口型模型：保留原视频人物外观，按新音频重新生成嘴部，面向复杂画面；开源推理代码和 12 步、1 步两个权重，1 步版额外做了遮挡修复、速度快约一个数量级。"
+        en: "ComplexSync from Quwan (WACV 2027), a video lip-sync model that keeps the person's look in existing footage and regenerates the mouth for new audio in complex scenes; inference code with 12-step and 1-step checkpoints, the latter adding occlusion restoration and running about ten times faster."
 
   - id: audio
     zh: "配乐与音效"
@@ -330,6 +348,9 @@ categories:
       - repo: QwenAudio/ThinkSound
         zh: "通义 ThinkSound，用思维链从任意模态生成音频，可给画面配音效。"
         en: "ThinkSound, chain-of-thought audio generation from any modality, including video."
+      - repo: ACE-Music/ACE-Music-V1-Flash
+        zh: "ACE Music V1 Flash 本地歌曲生成：根据描述和可选歌词生成最长 10 分钟、30 种语言的 48 kHz 立体声歌曲或纯音乐，边生成边播放，最低 8 GB 显存，可先写可编辑的乐谱，也能翻唱、分轨和转 MIDI；代码 Apache-2.0，权重为社区许可。"
+        en: "ACE Music V1 Flash local song generation: up to 10 minutes of 48 kHz stereo songs in 30 languages or instrumentals from a description and optional lyrics, streamed while it renders on GPUs from 8 GB, with an editable score step, covers, stem splitting and MIDI transcription; Apache-2.0 code, community-licensed weights."
 
   - id: post
     zh: "剪辑、字幕与后期"
@@ -429,6 +450,9 @@ categories:
       - repo: Carasibana/ComfyUI-H3-FaceRefine
         zh: "ComfyUI 节点包，逐帧跟踪 MiniMax H3 视频里的小脸，裁切放大后用 H3 重绘再贴回原片，改善远景、全景镜头里的人脸质量。"
         en: "ComfyUI nodes that track small faces in MiniMax H3 video frame by frame, crop and regenerate them with H3, then composite them back to fix faces in wide and distant shots."
+      - repo: KadoBOT/ComfyUI-H3-Continuity-Studio
+        zh: "ComfyUI 节点包，把 MiniMax H3 变成多镜头时间线：把前面片段的画面记忆带进后续镜头（换场景、换机位后也能延续），带俯视场景图、非破坏性剪辑、按区间局部重生成和故事写作辅助，另有抑制长链生成色偏的保护节点。"
+        en: "ComfyUI node pack that turns MiniMax H3 into a multi-shot timeline, carrying visual memory from earlier clips into later shots across scene and camera changes, with top-down scene maps, non-destructive editing, range-based regeneration, story-writing helpers and a node that limits colour drift over long chains."
 
   - id: prompts
     zh: "提示词与案例库"
